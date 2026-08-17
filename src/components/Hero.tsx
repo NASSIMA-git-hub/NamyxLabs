@@ -11,15 +11,8 @@ export default function Hero() {
         <div className="absolute bottom-0 left-0 h-[400px] w-[400px] rounded-full bg-[#7c3aed]/5 blur-[100px]" />
         <motion.div
           className="absolute top-1/4 left-1/3 h-72 w-72 rounded-full bg-gradient-to-br from-[#7c3aed]/15 to-[#a78bfa]/10 blur-[80px]"
-          animate={{
-            x: [0, 30, -20, 0],
-            y: [0, -20, 15, 0],
-          }}
-          transition={{
-            duration: 12,
-            repeat: Infinity,
-            ease: "easeInOut",
-          }}
+          animate={{ x: [0, 30, -20, 0], y: [0, -20, 15, 0] }}
+          transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
         />
       </div>
 

@@ -55,15 +55,12 @@ export default function Products() {
                     className={`h-6 w-6 ${product.iconColor}`}
                   />
                 </div>
-
                 <h3 className="text-xl font-bold text-gray-900">
                   {product.name}
                 </h3>
-
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-gray-600">
                   {product.description}
                 </p>
-
                 <a
                   href={product.href}
                   target="_blank"

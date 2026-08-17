@@ -56,7 +56,7 @@ export default function Footer() {
       </div>
 
       <div className="mx-auto mt-10 max-w-7xl border-t border-gray-100 pt-6 text-center text-sm text-gray-400">
-        &copy; {new Date().getFullYear()} NamyxLabs. All rights reserved.
+        &copy; 2026 NamyxLabs. All rights reserved.
       </div>
     </footer>
   );

@@ -4,6 +4,13 @@ import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+
+const navLinks = [
+  { label: "Products", href: "#products" },
+  { label: "About", href: "#about" },
+  { label: "Contact", href: "#contact" },
+];
 
 function GitHubIcon({ className }: { className?: string }) {
   return (
@@ -20,13 +27,6 @@ function LinkedInIcon({ className }: { className?: string }) {
     </svg>
   );
 }
-import { motion, AnimatePresence } from "framer-motion";
-
-const navLinks = [
-  { label: "Products", href: "#products" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
-];
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -94,7 +94,7 @@ export default function Navbar() {
             <LinkedInIcon className="h-5 w-5" />
           </a>
           <a
-            href="#contact"
+            href="mailto:hello@namyxlabs.com"
             className="inline-flex items-center rounded-full bg-[#7c3aed] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#6d28d9]"
           >
             Get in touch
@@ -134,13 +134,13 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="#contact"
+                href="mailto:hello@namyxlabs.com"
                 onClick={() => setMobileOpen(false)}
                 className="mt-2 inline-flex items-center justify-center rounded-full bg-[#7c3aed] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#6d28d9]"
               >
                 Get in touch
               </a>
-              <div className="flex items-center justify-center gap-3 pt-3">
+              <div className="flex items-center gap-3 pt-3">
                 <a
                   href="https://github.com/NamyxLabs"
                   target="_blank"
