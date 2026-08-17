@@ -79,7 +79,7 @@ export default function Navbar() {
             href="https://github.com/NamyxLabs"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 transition-colors hover:text-[#7c3aed]"
+            className="text-gray-400 transition-colors hover:text-[#7c3aed]"
             aria-label="GitHub"
           >
             <GitHubIcon className="h-5 w-5" />
@@ -88,13 +88,13 @@ export default function Navbar() {
             href="https://www.linkedin.com/company/namyx-labs"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 transition-colors hover:text-[#7c3aed]"
+            className="text-gray-400 transition-colors hover:text-[#7c3aed]"
             aria-label="LinkedIn"
           >
             <LinkedInIcon className="h-5 w-5" />
           </a>
           <a
-            href="mailto:hello@namyxlabs.com"
+            href="#contact"
             className="inline-flex items-center rounded-full bg-[#7c3aed] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#6d28d9]"
           >
             Get in touch
@@ -134,7 +134,7 @@ export default function Navbar() {
                 </a>
               ))}
               <a
-                href="mailto:hello@namyxlabs.com"
+                href="#contact"
                 onClick={() => setMobileOpen(false)}
                 className="mt-2 inline-flex items-center justify-center rounded-full bg-[#7c3aed] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#6d28d9]"
               >
@@ -145,7 +145,7 @@ export default function Navbar() {
                   href="https://github.com/NamyxLabs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-gray-500 transition-colors hover:text-[#7c3aed]"
+                  className="text-gray-400 transition-colors hover:text-[#7c3aed]"
                   aria-label="GitHub"
                 >
                   <GitHubIcon className="h-5 w-5" />
@@ -154,7 +154,7 @@ export default function Navbar() {
                   href="https://www.linkedin.com/company/namyx-labs"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-gray-500 transition-colors hover:text-[#7c3aed]"
+                  className="text-gray-400 transition-colors hover:text-[#7c3aed]"
                   aria-label="LinkedIn"
                 >
                   <LinkedInIcon className="h-5 w-5" />
